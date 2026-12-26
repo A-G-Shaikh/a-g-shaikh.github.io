@@ -18,8 +18,6 @@ May you find a book below that helps you clarify, heal and grow :
 | Crisis of the Modern World                       | René Guénon                  |
 | On Becoming a Person                             | Carl Rogers                  |
 | Qisas an Nabiyeen                                | Abul Hasan Ali Nadwi         |
-| A Short History of Nearly Everything             | Bill Bryson         |
-| As Long as the Lemon Trees Grow                  | Zoulfa Katouh          |
 | The Year of Magical Thinking                     | Joan Didion          |
 
 ---
@@ -42,6 +40,7 @@ May you find a book below that helps you clarify, heal and grow :
 | Meditations                                      | Marcus Aurelius             |
 | A Treasury of Al-Ghazali                         | Mustafa Abu Sway             |
 | Aphorisms of Ibn Ata Allah                       | Ibn Ata Allah al-Iskandari          |
+| The Screwtape Letters                            | C.S. Lewis       |
 | Road to Mecca                                    | Muhammad Asad             |
 | Deliverance from Error                           | Al-Ghazali         |
 | Islam at the Crossroads                          | Muhammad Asad             |
@@ -84,11 +83,13 @@ May you find a book below that helps you clarify, heal and grow :
 | Pain and Passing                 | Joel Hayward     |
 | Poetry please !                  | BBC Radio 4          |
 | Nation’s Favourite Poems         | BBC              |
+| 101 Poems to fall in love with   | Daisy Goodwin     |
 | Hafez : The Poets of Shiraz      | D. Davis                   |
 | International Poetry             | Bartram          |
 | Poems of the Countryside         | Various & G. Benningfield                   |
 | Classic Poetry                   | Rosen & Walters  |
 | Best-Loved Poems                 | Neil Philip      |
+| 101 Poems: A survival Kit       | Daisy Goodwin     |
 | Anthology of Popular Verse       | C. Huverford     |
 | The Odyssey                      | Homer             |
 | Poems for Gardeners              | Various          |
@@ -134,6 +135,7 @@ May you find a book below that helps you clarify, heal and grow :
 | Animal Farm                                                       | George Orwell          |
 | A Kind of Spark                                                  | Ellie McNicoll             |
 | Lord of the Flies                                                 | William Golding        |
+| As Long as the Lemon Trees Grow                  | Zoulfa Katouh          |
 | The Time Machine / War of the Worlds / Invisible Man / Dr. Moreau | H.G. Wells             |
 | A Tale of Two Cities                                              | Charles Dickens        |
 | The Curious Incident of the Dog in the Night-Time                 | Mark Haddon         |
@@ -145,6 +147,7 @@ May you find a book below that helps you clarify, heal and grow :
 | Hadji Murad                                                       | Leo Tolstoy          |
 | The Rosie Project                                                 | Graeme Simison         |
 | Silas Marner                                                      | George Eliot          |
+| An Unkindness of Ghosts                                           | Solomon Rivers          |
 | The Martian                                                       | Andy Weir              |
 | The Old Man and the Sea                                           | Ernest Hemingway       |
 | Men Without Women                                                 | Ernest Hemingway       |
@@ -182,18 +185,20 @@ May you find a book below that helps you clarify, heal and grow :
 | Kensuke's Kingdom                    | Michael Morpurgo          |
 | The Adventures of Pinocchio          | Carlo Collodi          |
 | The Tale of Peter Rabbit             | Beatrix Potter         |
+| The Polar Express                    | Chris Van Allsburg      |
 | The Hobbit                           | J.R.R. Tolkien         |
 | The Prince and the Pauper            | Mark Twain             |
 | Boy, Going Solo                      | Roald Dahl         |
 | Harry Potter                         | J.K Rowling          |
 | The Jungle Book                         | Rudyard Kipling        |
+| Inside Out                           |                       |
 | Animorphs                            | Katherine Applegate       |
 | The Chronicles of Narnia              | C.S. Lewis       |
 
 
 ---
 
-### Psychology & Self-Development
+### Science & Self-Development
 
 | ---------------------------------------------- | --------------------- |
 | Man’s Search for Meaning                       | Viktor Frankl         |
@@ -221,6 +226,7 @@ May you find a book below that helps you clarify, heal and grow :
 | In the Realm of Hungry Ghosts                  | Gabor Mate          |
 | How to Live                                    | Derek Sivers          |
 | Staying OK                                     | Thomas Harris          |
+| So good they can't ignore you                  | Cal Newport       |
 | 7 Habits of Highly Effective People            | Stephen Covey         |
 | AuDHD                                          | Khurram Sadiq                   |
 | How to Read a Book                             | Mortimer Adler        |
@@ -229,6 +235,7 @@ May you find a book below that helps you clarify, heal and grow :
 | Bad Science                                    | Ben Goldacre          |
 | Driven to Distraction                          | Edward Hallowell      |
 | Love                                           | Eric Fromm            |
+| Drive                                           | Bill Collins        |
 | Silence Your Mind                              | Ramesh Manocha        |
 | We are all Stardust                            | Stefan Klein         |
 | When I Say No I Feel Guilty                    | Manuel J. Smith       |
@@ -236,6 +243,7 @@ May you find a book below that helps you clarify, heal and grow :
 | Help!                                          | Oliver Burkeman       |
 | Into the Magic Shop                            | James Doty            |
 | Dream Yoga                                     | Andrew Holecek        |
+| Dreams from my Father                          | Barak Obama         |
 | Hopeful                                        | Omid Djalili          |
 | Pretending to be normal                        | Liane Wiley          |
 | Can’t Hurt Me                                  | David Goggins         |
@@ -255,6 +263,7 @@ May you find a book below that helps you clarify, heal and grow :
 | The Death of Common Sense                      | Philip Howard         |
 | The Prince                                     | Machiavelli           |
 | Wittgenstein for Beginners                     | Heaton & Groves       |
+| A Short History of Nearly Everything             | Bill Bryson         |
 | Kafka for Beginners                            | Mairowitz             |
 | Surely You’re Joking, Mr Feynman               | Richard Feynman       |
 | Stand Tall Little Girl                         | Hope Virgo            |

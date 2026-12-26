@@ -1,0 +1,78 @@
+<div class="poetry">
+
+  <div id="poems" aria-live="polite">
+    {% for poem in site.poems %}
+    <article class="poem" data-slug="{{ poem.title | slugify }}" dir="auto"{% if poem.lang %} lang="{{ poem.lang }}"{% endif %}>
+      <h2>{{ poem.title | escape }}</h2>
+      {% if poem.author %}<p class="poem-author">{{ poem.author | escape }}</p>{% endif %}
+      <div class="poem-body">{{ poem.content }}</div>
+    </article>
+    {% else %}
+    <p>No poems yet. Add a Markdown file to the _poems folder.</p>
+    {% endfor %}
+  </div>
+
+  <button type="button" id="next-poem" class="poem-button" hidden>Another poem</button>
+
+  <hr>
+  <details class="poem-browse">
+  <summary>Browse all poems ({{ site.poems.size }})</summary>
+  {% assign sorted = site.poems | sort: "title" %}
+  {% assign themes = sorted | group_by: "theme" | sort: "name" %}
+  {% for group in themes %}
+  <h3>{% if group.name == "" %}Other{% else %}{{ group.name | capitalize | escape }}{% endif %}</h3>
+  <ul class="poem-list">
+    {% for poem in group.items %}
+    <li><a href="#{{ poem.title | slugify }}">{{ poem.title | escape }}</a>{% if poem.author %}<br><span class="poem-author">{{ poem.author | escape }}</span>{% endif %}</li>
+    {% endfor %}
+  </ul>
+  {% endfor %}
+  </details>
+</div>
+
+<script>
+(function () {
+  var poems = Array.prototype.slice.call(document.querySelectorAll('.poem'));
+  var button = document.getElementById('next-poem');
+  if (!poems.length) return;
+  var deck = [], current = -1;
+
+  function show(i) {
+    current = i;
+    poems.forEach(function (p, n) { p.hidden = n !== i; });
+    history.replaceState(null, '', '#' + poems[i].dataset.slug);
+  }
+
+  // Shuffled deck: every poem appears once before any repeats
+  function next() {
+    if (!deck.length) {
+      deck = poems.map(function (_, n) { return n; })
+                  .filter(function (n) { return n !== current; });
+      for (var i = deck.length - 1; i > 0; i--) {
+        var j = Math.floor(Math.random() * (i + 1)), t = deck[i];
+        deck[i] = deck[j]; deck[j] = t;
+      }
+    }
+    if (deck.length) show(deck.pop());
+  }
+
+  function fromHash() {
+    return poems.findIndex(function (p) { return '#' + p.dataset.slug === location.hash; });
+  }
+
+  var start = fromHash();
+  if (start > -1) show(start); else next();
+  button.hidden = poems.length < 2;
+  button.addEventListener('click', function () {
+    next();
+    poems[current].scrollIntoView();
+  });
+  window.addEventListener('hashchange', function () {
+    var i = fromHash();
+    if (i > -1) {
+      show(i);
+      poems[i].scrollIntoView();
+    }
+  });
+})();
+</script>

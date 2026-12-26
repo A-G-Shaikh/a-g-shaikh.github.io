@@ -64,7 +64,10 @@ navigation:
     icon: info
   - title: Articles
     url: /articles
-    icon: edit
+    icon: folder
+  - title: Poetry
+    url: /poems
+    icon: edit 
   - title: Dua
     url: /dua
     icon: users
@@ -74,7 +77,8 @@ navigation:
   - title: Contact
     url: /contact
     icon: mail   
-     
+
+
 rss_enabled: false
 
 defaults:
@@ -89,6 +93,9 @@ defaults:
       reading_time: true
       share: true
 
+collections:
+  poems:
+    output: false
 
 # Homepage configuration
 homepage:
@@ -106,8 +113,8 @@ homepage:
     subtitle: "A place to seek and share knowledge"
     image: "welcome-to-arsxy-theme.webp"
     buttons:
-      - label: "Browse all articles"
-        url: "/articles/"
+      - label: "Poems"
+        url: "/poems"
         primary: true 
       - label: "Library"
         url: "/library/"

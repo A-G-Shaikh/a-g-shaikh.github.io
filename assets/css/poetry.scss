@@ -1,0 +1,20 @@
+---
+---
+.poetry { max-width: 34rem; margin: 0 auto; padding: 2rem 0; }
+.poem { font-family: 'Iowan Old Style', Palatino, Georgia, serif; min-height: 18rem; }
+.poem[hidden], .poem-button[hidden] { display: none; }
+.poem-author { opacity: .7; font-style: italic; }
+.poem-body p { white-space: pre-line; line-height: 1.8; }
+.poem-button {
+  font: inherit; color: inherit; background: transparent; cursor: pointer;
+  border: 2px solid #6366f1; border-radius: 6px; padding: .6rem 1.2rem;
+}
+.poem-button:hover { background: rgba(99, 102, 241, .12); }
+.poem-button:focus-visible { outline: 3px solid #6366f1; outline-offset: 3px; }
+.poem { scroll-margin-top: 6rem; }
+.poetry hr { margin: 2.5rem 0 1.5rem; }
+.poetry .poem-list { list-style: none; margin: 0; padding: 0; }
+.poem-list li { margin-bottom: 1rem; }
+.poem-browse summary { cursor: pointer; padding: .5rem 0; }
+.poem-browse summary:focus-visible { outline: 3px solid #6366f1; outline-offset: 3px; }
+.poetry .poem-browse .poem-list { margin-top: 1rem; }
