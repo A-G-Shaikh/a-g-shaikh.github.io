@@ -15,4 +15,4 @@ Depress
 
 Who are we trying to impress ?
 
-So rather than opress, why not instead choose to express ? 
+So rather than oppress, why not instead choose to express ? 
